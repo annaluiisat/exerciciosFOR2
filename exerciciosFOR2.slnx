@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="exercicios01/exercicios01.csproj" />
+  <Project Path="exercicios02/exercicios02.csproj" />
+  <Project Path="exercicios03/exercicios03.csproj" />
+  <Project Path="exercicios04/exercicios04.csproj" />
+  <Project Path="exercicios05/exercicios05.csproj" />
+  <Project Path="exercicios06/exercicios06.csproj" Id="c1bc272c-6edd-4c2b-a1a2-1a442b21e6dc" />
+  <Project Path="exercicios07/exercicios07.csproj" Id="f3d32236-f120-4c12-9268-263b30dfb55d" />
+  <Project Path="exercicios08/exercicios08.csproj" Id="7802749b-d318-4599-a62a-7dcc42d8d054" />
+  <Project Path="exercicios09/exercicios09.csproj" Id="377fd975-4e7b-46ab-9112-5e415a375f03" />
+  <Project Path="exercicios10/exercicios10.csproj" Id="ccb00817-4f52-4fdd-9d7d-0082020b08f2" />
+</Solution>
